@@ -15,3 +15,4 @@
   * Consider AnnotationHandler design patterns filter chain?
   * OutputBuffer will become a Filter-style pattern (with chain.continue() or similar)
   * Rename @URLPattern to @PathPattern?
+  * Rename @ValidateRegExp to @Matches
