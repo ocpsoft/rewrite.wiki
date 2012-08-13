@@ -16,3 +16,7 @@
   * OutputBuffer will become a Filter-style pattern (with chain.continue() or similar)
   * Rename @URLPattern to @PathPattern?
   * Rename @ValidateRegExp to @Matches
+  * Remove set/getBindingBuilder() and use get/put from XxContext arguments
+
+For next time:
+  * Need to discuss Action / PhaseAction handler chaining / delegating / overriding / extending.
