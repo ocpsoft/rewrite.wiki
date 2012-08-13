@@ -12,6 +12,8 @@
 
 Notes & Actions:
 ================
+Things we agreed or partially agreed on:
+
   * Rename @URLAction to @Invoke or @RequestAction?
   * Consider AnnotationHandler design patterns filter chain?
   * OutputBuffer will become a Filter-style pattern (with chain.continue() or similar)
