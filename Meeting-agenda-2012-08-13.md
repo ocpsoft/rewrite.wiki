@@ -18,5 +18,5 @@
   * Rename @ValidateRegExp to @Matches
   * Remove set/getBindingBuilder() and use get/put from XxContext arguments
 
-For next time:
+* For next time:
   * Need to discuss Action / PhaseAction handler chaining / delegating / overriding / extending.
