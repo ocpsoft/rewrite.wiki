@@ -8,3 +8,10 @@
 * Things to discuss from last week:
   * API naming of OutputBuffer API
   * Where to put the code for PrettyFaces 4.x???
+
+
+
+* Notes & Actions:
+  * Rename @URLAction to @Invoke or @RequestAction?
+  * Consider AnnotationHandler design patterns filter chain?
+  * OutputBuffer will become a Filter-style pattern (with chain.continue() or similar)
