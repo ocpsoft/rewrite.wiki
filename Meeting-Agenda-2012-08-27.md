@@ -1,3 +1,5 @@
+Christian and Lincoln attended.
+
 # Discuss Rewrite ResponseContentInterceptor and ResponseStreamWrapper
 
 # Discuss AnnotationHandlerChain
