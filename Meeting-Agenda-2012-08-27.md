@@ -11,6 +11,7 @@ All chains will `proceed()` method will have empty argument list unless otherwis
 Decided to merge PrettyFaces codebase into Rewrite project (faces integration) for technical simplicity reasons. We will discuss how to continue branding w/PrettyFaces once we have established things the way we want them to be, with the functionality we want to deliver/release.
 
 New modules will be named:
+
     rewrite-config-annotations-api  -> rewrite-annotations-api
     rewrite-config-annotations-impl -> rewrite-annotations-impl
 
