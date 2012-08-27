@@ -17,6 +17,8 @@ New modules will be named:
 
     prettyfaces-annotations
       -> rewrite-config-annotations
-      -> rewrite-integration-faces-annotations`
+      -> rewrite-integration-faces-annotations
 
+    prettyfaces-shiro -> rewrite-security-integration-shiro
+    
 PrettyFaces will likely continue as a brand only, with some backwards compatibility support (if needed,) but all new functionality will be implemented and maintained in Rewrite.
