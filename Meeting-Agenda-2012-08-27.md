@@ -1,6 +1,7 @@
 Christian and Lincoln attended.
 
 # Discuss Rewrite ResponseContentInterceptor and ResponseStreamWrapper
+All chains will `proceed()` method will have empty argument list unless otherwise required.
 
 # Discuss AnnotationHandlerChain
 All chains will `proceed()` method will have empty argument list unless otherwise required.
