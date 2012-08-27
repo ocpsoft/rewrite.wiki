@@ -1,0 +1,10 @@
+# Discuss Rewrite ResponseContentInterceptor and ResponseStreamWrapper
+
+# Discuss AnnotationHandlerChain
+All chains will `proceed()` method will have empty argument list unless otherwise required.
+
+# Discuss PrettyFaces & Rewrite Project organization
+
+Decided to merge PrettyFaces codebase into Rewrite project (faces integration) for technical simplicity reasons. We will discuss how to continue branding w/PrettyFaces once we have established things the way we want them to be, with the functionality we want to deliver/release.
+
+PrettyFaces will likely continue as a brand only, with some backwards compatibility support (if needed,) but all new functionality will be implemented and maintained in Rewrite.
