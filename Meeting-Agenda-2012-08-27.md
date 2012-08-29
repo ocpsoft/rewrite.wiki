@@ -4,7 +4,7 @@ Christian and Lincoln attended.
 All chains will `proceed()` method will have empty argument list unless otherwise required.
 
 # Discuss AnnotationHandlerChain
-All chains will `proceed()` method will have empty argument list unless otherwise required.
+~~All chains will `proceed()` method will have empty argument list unless otherwise required.~~
 
 # Discuss PrettyFaces & Rewrite Project organization
 
