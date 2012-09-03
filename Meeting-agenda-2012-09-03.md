@@ -18,3 +18,5 @@
     * Con: Required for EVERY action/binding in JSF
   * Add SPI used by existing RequestActionHandler/ParameterBindingHandler. JSF integration can automatically plug in and add the deferral.
     * Con: Now way to distinguish class used in JSF from others
+  * Obtain ELContext without FacesContext so that we can inject without deferral.
+    * LOL, just found this: http://stackoverflow.com/questions/1677555/how-to-generate-an-elcontext-without-an-active-facescontext
