@@ -1,4 +1,4 @@
-* Most of the non-JSF annotations has been moved to Rewrite:
+* Most of the non-JSF annotations has been moved to Rewrite ([66](https://github.com/ocpsoft/rewrite/issues/66)):
   * See package: [org.ocpsoft.rewrite.annotation](https://github.com/ocpsoft/rewrite/tree/master/config-annotations/src/main/java/org/ocpsoft/rewrite/annotation)
   * Started to build a set of [integration tests](https://github.com/ocpsoft/rewrite/tree/master/config-annotations/src/test/java/org/ocpsoft/rewrite/annotation) for it
 * Created generic way to refer to converters ([#65](https://github.com/ocpsoft/rewrite/issues/65)) and validators using an SPI [ConverterProvider](https://github.com/ocpsoft/rewrite/blob/master/config-annotations/src/main/java/org/ocpsoft/rewrite/annotation/spi/ConverterProvider.java) (and [ValidatorProvider](https://github.com/ocpsoft/rewrite/blob/master/config-annotations/src/main/java/org/ocpsoft/rewrite/annotation/spi/ValidatorProvider.java))
