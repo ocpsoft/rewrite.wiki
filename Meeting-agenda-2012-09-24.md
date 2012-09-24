@@ -9,6 +9,8 @@
 ## **Pending tasks for releasing 2.0**
 
 * Agree on annotation names as we cannot change them easily afterwards
+  * Rename @ParameterBinding -> @Binding -> @Parameter?
+  * Rename @MappingId -> @RuleId
 * Immutability of Rewrite?
 * How to handle query parameters in annotation API?
 * Transformer API module naming issue. Idea:
