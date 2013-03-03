@@ -1,5 +1,7 @@
 Welcome to the rewrite wiki!
 
+* [[Releasing]]
+
 # Meetings
 
 * **[[Meeting Agenda 2012-09-24]]** - Discuss pending tasks for 2.0
