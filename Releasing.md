@@ -36,7 +36,16 @@ If you belong to the (very small) group of people with a localized Git version, 
 * Check that everything looks good
 * Release!
 
-## 6. Merge back to master
+## 6. Generate distribution and javadocs (untested)
+
+    $ git checkout 2.0.0.Alpha4
+    $ mvn clean install javadoc:aggregate
+
+Result:
+* `target/site/apidocs`
+* `distribution/target/*.zip`
+
+## 7. Merge back to master
 
     $ git checkout master
     $ git merge release
