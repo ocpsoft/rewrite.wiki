@@ -1,6 +1,7 @@
 Welcome to the rewrite wiki!
 
-* [[Releasing]]
+* [[Releasing]] - Releasing Rewrite
+* [[Snapshots]] - Testing the latest development snapshots
 
 # Meetings
 
