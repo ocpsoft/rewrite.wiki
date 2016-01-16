@@ -2,6 +2,7 @@ Welcome to the rewrite wiki!
 
 * [[Releasing]] - Releasing Rewrite
 * [[Snapshots]] - Testing the latest development snapshots
+* [[Roadmap]] - Roadmap for further releases
 
 # Meetings
 
