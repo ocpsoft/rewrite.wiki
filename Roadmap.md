@@ -1,4 +1,4 @@
-Some ideas and planning for futher releases:
+Some ideas and planning for further releases:
 
 ## Rewrite 4.0.0
 
