@@ -10,8 +10,8 @@ If you belong to the (very small) group of people with a localized Git version, 
 
 Prepare the GPG agent and use what to keep the GPG session alive
 
-    gpg2 --clearsign -o /dev/null /etc/issue 
-    watch "echo PING | gpg2 --clearsign"
+    $ gpg2 --clearsign -o /dev/null /etc/issue 
+    $ watch "echo PING | gpg2 --clearsign"
 
 ## Update everything
 
