@@ -1,5 +1,10 @@
 # Releasing
 
+## CURRENT PROCESS
+
+    mvnw release:clean release:prepare -DskipTests=true -Darguments="-DskipTests=true -Dmaven.test.skip=true" -DdevelopmentVersion=X.Y.Z-SNAPSHOT -DreleaseVersion=X.Y.Z.Final -Dtag=X.Y.Z.Final
+    mvnw release:perform -DskipTests=true -Darguments="-DskipTests=true -Dmaven.test.skip=true" -Prelease-sign-artifacts,release
+
 ## Prepare
 
 If you belong to the (very small) group of people with a localized Git version, do this to work around [MRELEASE-812](http://jira.codehaus.org/browse/MRELEASE-812):
